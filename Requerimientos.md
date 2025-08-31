@@ -1,4 +1,4 @@
-1. ¿Cómo especificarías mejor el requerimiento? (Validación)
+# 1. ¿Cómo especificarías mejor el requerimiento? (Validación)
 
 2. ¿Cómo asegurarías que el programa cumpla el requerimiento? (Verificación)
 
